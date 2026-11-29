@@ -1,4 +1,4 @@
-const DEFAULT_AVATAR = "../assets/logo2.png";
+const DEFAULT_AVATAR = "./assets/logo2.png";
 
 const profileModal = document.getElementById("profile-modal");
 const avatarSmall = document.getElementById("avatar");

@@ -10,7 +10,7 @@ body {
   min-height: 100vh;
   display: grid;
   grid-template-rows: auto 1fr auto;
-  background: url("../assets/background2.png") center / cover no-repeat;
+  background: url("./assets/background2.png") center / cover no-repeat;
 }
 
 header {
