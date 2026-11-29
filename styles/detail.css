@@ -1,0 +1,160 @@
+/* ===== TRANG CHI TIẾT ===== */
+.detail-header {
+    padding: 40px 15px 50px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 22px;
+    border-radius: 30px;
+    background: var(--orange);
+    color: var(--btn-text);
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.25s;
+}
+
+.back-link:hover {
+    background: var(--teal);
+    color: var(--white);
+}
+
+/* CSS Grid: ảnh bên trái, tên + nguyên liệu bên phải, cách chế biến bên dưới */
+.detail-card {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    grid-template-areas:
+        "image info"
+        "image ingredients"
+        "steps steps";
+    gap: 25px;
+}
+
+/* Khung chung: viền màu + bo góc + đổ bóng */
+.box {
+    padding: 25px;
+    border: 3px solid var(--lime);
+    border-radius: 22px;
+    background: var(--white);
+    box-shadow: 0 8px 20px rgba(22, 191, 165, 0.2);
+    animation: fadeUp 0.7s ease both;
+}
+
+.box-image {
+    grid-area: image;
+    padding: 12px;
+    border-color: var(--teal);
+}
+
+.box-info {
+    grid-area: info;
+    border-color: var(--sea);
+    animation-delay: 0.1s;
+}
+
+.box-ingredients {
+    grid-area: ingredients;
+    border-color: var(--orange);
+    background: var(--cream);
+    animation-delay: 0.2s;
+}
+
+.box-steps {
+    grid-area: steps;
+    animation-delay: 0.3s;
+}
+
+.box-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* Tiêu đề trong khung */
+#detail-content .box h2 {
+    margin: 0 0 15px;
+    font-size: 28px;
+    color: var(--green-dark);
+}
+
+#detail-content .box h3 {
+    display: inline-block;
+    margin: 0 0 15px;
+    padding: 6px 18px;
+    border-radius: 25px;
+    background: var(--teal);
+    color: var(--white);
+    font-size: 16px;
+}
+
+/* Nhãn nhỏ */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    padding: 8px 16px;
+    border: 2px solid var(--sea);
+    border-radius: 25px;
+    background: var(--sea-light);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Danh sách nguyên liệu */
+.box-ingredients ul {
+    list-style: none;
+}
+
+#detail-content .box li {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0;
+    padding: 9px 4px;
+    border-bottom: 2px dashed rgba(255, 155, 82, 0.5);
+    line-height: 1.4;
+}
+
+#detail-content .box li:last-child {
+    border-bottom: none;
+}
+
+.measure {
+    color: #A14B00;
+    font-weight: bold;
+    text-align: right;
+}
+
+#detail-content .box-steps p {
+    margin: 0;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 18px;
+    text-align: center;
+    background: var(--teal);
+    color: var(--white);
+}
+
+@media (max-width: 700px) {
+    .detail-card {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "image"
+            "info"
+            "ingredients"
+            "steps";
+    }
+
+    .box {
+        padding: 20px;
+    }
+}

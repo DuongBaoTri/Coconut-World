@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký - Coco Summer</title>
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+  <header>
+    <img src="../assets/logo2.png" alt="Logo" class="logo">
+    <span class="brand">CoconutFresh Summer</span>
+  </header>
+
+  <main>
+    <form id="registerForm" class="form-box">
+      <h2>Đăng ký</h2>
+
+      <input type="text" id="username" placeholder="Tên người dùng">
+      <input type="email" id="email" placeholder="Địa chỉ Gmail">
+
+      <div class="password-box">
+        <input type="password" id="password" placeholder="Mật khẩu">
+        <span class="eye" id="toggleEye">👁</span>
+      </div>
+
+      <p id="message" class="message"></p>
+
+      <button type="submit">Đăng ký</button>
+
+      <label class="check">
+        <input type="checkbox" id="remember"> Ghi nhớ tôi
+      </label>
+
+      <p class="switch">Đã có tài khoản? <a href="login.html">Đăng nhập ngay</a></p>
+    </form>
+  </main>
+
+  <footer>© 2026 Coco Summer - Cửa hàng sản phẩm dừa</footer>
+
+  <script src="../scripts/auth.js"></script>
+</body>
+</html>

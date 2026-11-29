@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám phá món ngon từ dừa</title>
+    <link rel="stylesheet" href="../styles/index.css">
+</head>
+<body>
+
+<header>
+    <!-- Hình tròn + tên người dùng -->
+    <div class="profile-chip" id="profile-open">
+        <img id="avatar" class="avatar-small" src="../assets/logo2.png" alt="Ảnh đại diện">
+        <span id="username-display"></span>
+    </div>
+
+    <!-- Icon bay lơ lửng -->
+    <span class="float f1">🥥</span>
+    <span class="float f2">🌴</span>
+    <span class="float f3">🍍</span>
+    <span class="float f4">🌊</span>
+
+    <h1>Coconut World</h1>
+    <p>Khám phá thế giới món ngon từ dừa</p>
+    <div class="search-box">
+    <input type="search" id="search-input" placeholder="🔍 Tìm món ăn, thức uống...">
+</div>
+</header>   
+
+<nav>
+    <button onclick="loadMeals()">Món ăn từ dừa</button>
+    <button onclick="loadDrinks()">Thức uống từ dừa</button>
+</nav>  
+
+<main>
+    <h2 id="category-title">Món ăn từ dừa</h2>
+
+    <p id="loading"></p>
+
+    <div id="food-list" class="food-list"></div>
+<p id="search-empty" hidden>Không tìm thấy kết quả phù hợp.</p>
+</main>
+
+
+<!-- Cửa sổ hồ sơ người dùng -->
+<div id="profile-modal" class="modal">
+    <div class="modal-content">
+        <button class="close" id="profile-close">✕</button>
+
+        <div class="profile-form">
+            <h2>Hồ sơ của tôi</h2>
+
+            <img id="avatar-big" class="avatar-big" src="../assets/logo2.png" alt="Ảnh đại diện">
+
+            <input type="file" id="avatar-input" accept="image/*">
+            <button id="avatar-remove">Xóa ảnh</button>
+
+            <h3>Đổi tên người dùng</h3>
+            <input type="text" id="new-username" placeholder="Tên người dùng mới">
+            <button id="save-username">Lưu tên</button>
+
+            <h3>Đổi mật khẩu</h3>
+            <input type="password" id="old-password" placeholder="Mật khẩu hiện tại">
+            <input type="password" id="new-password" placeholder="Mật khẩu mới (ít nhất 6 ký tự)">
+            <button id="save-password">Đổi mật khẩu</button>
+
+            <p id="profile-message" class="profile-message"></p>
+
+            <button id="logout">Đăng xuất</button>
+            <button id="delete-account" class="danger">Xóa tài khoản</button>
+        </div>
+    </div>
+</div>
+
+<script src="../scripts/index.js"></script>
+<script src="../scripts/profile.js"></script>
+<script src="../scripts/effects.js"></script>
+<script src="../scripts/searchbar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* CSS Grid chia 3 phần: header - main - footer */
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background: url("../assets/background2.png") center / cover no-repeat;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 4px #0077b6;
+}
+
+main {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 380px;
+  padding: 35px;
+  display: grid;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 119, 182, 0.35);
+}
+
+.form-box h2 {
+  color: #0077b6;
+  font-size: 28px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid #90e0ef;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ff7f50;
+}
+
+.password-box {
+  position: relative;
+}
+
+.eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+}
+
+button {
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ff7f50, #ffb703);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.check {
+  font-size: 14px;
+  color: #333;
+}
+
+.switch {
+  font-size: 14px;
+  color: #333;
+}
+
+.switch a {
+  color: #0077b6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.message {
+  font-size: 14px;
+  color: #e63946;
+  min-height: 18px;
+}
+
+.message.success {
+  color: #2a9d8f;
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  color: #fff;
+  background: rgba(0, 119, 182, 0.6);
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header {
+    padding: 10px 15px;
+  }
+  .form-box {
+    padding: 25px;
+  }
+}
